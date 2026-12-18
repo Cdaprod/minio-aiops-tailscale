@@ -55,7 +55,7 @@ The following directory tree is programatically generated to provide an overview
     │   └── weaviate_logs.txt
     └── schema.json
 
-9 directories, 24 files
+10 directories, 24 files
 
 ```
 <!-- DIRECTORY_TREE_END -->
